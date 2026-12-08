@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Surjeet Kumar — Python &amp; Django Developer</title>
+  <meta name="description" content="Surjeet Kumar is a Python and Django Developer who builds Django REST APIs, payment integrations, and real-time systems for healthcare and telemedicine platforms, with LLM and RAG workflows.">
+  <meta name="author" content="Surjeet Kumar">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f5f2ea" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d1411" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Surjeet Kumar — Python &amp; Django Developer">
+  <meta property="og:description" content="I build Django REST APIs, payment integrations, and real-time systems for healthcare and telemedicine platforms.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231d5b4c'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial,Helvetica,sans-serif' font-size='26' font-weight='700' fill='%23f8f5ee'%3ESK%3C/text%3E%3Ccircle cx='51' cy='13' r='6' fill='%23e9a23b'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=DM+Sans:opsz,wght@9..40,400..700&amp;family=JetBrains+Mono:wght@400..700&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+
+  <script>
+    // Runs before first paint: turns on JS-only styles and applies a saved theme without a flash.
+    document.documentElement.classList.add("js");
+    try {
+      var savedTheme = localStorage.getItem("theme");
+      if (savedTheme === "light" || savedTheme === "dark") {
+        document.documentElement.setAttribute("data-theme", savedTheme);
+      }
+    } catch (e) {}
+    // Safety net: if script.js never runs, show all content instead of leaving it faded out.
+    window.addEventListener("load", function () {
+      setTimeout(function () {
+        if (!window.portfolioReady) document.documentElement.classList.remove("js");
+      }, 2000);
+    });
+  </script>
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Line icons (Feather / Lucide style), used with <use href="#i-..."> -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5M12 15V3"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+    <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></symbol>
+    <symbol id="i-server" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><path d="M6 6h.01M6 18h.01"/></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></symbol>
+    <symbol id="i-git-branch" viewBox="0 0 24 24"><path d="M6 3v12"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></symbol>
+    <symbol id="i-plug" viewBox="0 0 24 24"><path d="M12 22v-5M9 8V2M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8z"/></symbol>
+  </svg>
+
+  <!-- ============ Header ============ -->
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Surjeet Kumar, back to top">
+        <span class="brand-mark" aria-hidden="true">SK</span>
+        <span class="brand-name">Surjeet Kumar</span>
+      </a>
+
+      <nav class="nav-links" id="site-nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-cv" href="Surjeet-Kumar-CV.pdf" download>Download CV</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" type="button" aria-label="Switch theme">
+          <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+          <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        </button>
+        <a class="btn btn-primary btn-small nav-cta" href="Surjeet-Kumar-CV.pdf" download>
+          <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Download CV
+        </a>
+        <button class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <svg class="icon icon-menu" aria-hidden="true"><use href="#i-menu"/></svg>
+          <svg class="icon icon-close" aria-hidden="true"><use href="#i-x"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ Hero ============ -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="pill reveal"><span class="pulse" aria-hidden="true"></span>Python Developer at Flexsin Technologies</p>
+          <h1 class="hero-title reveal" style="--d: 80ms">
+            <span class="hero-hi">Hi, I'm</span>
+            <span class="marker">Surjeet Kumar</span>
+          </h1>
+          <p class="hero-role reveal" style="--d: 140ms">Python <span class="amp">&amp;</span> Django Developer</p>
+          <p class="hero-lede reveal" style="--d: 200ms">I build Django REST APIs for healthcare and telemedicine platforms, from payments, wallets, and refunds to real-time notifications and the Linux servers they run on. I also bring LLMs and RAG into Django applications.</p>
+          <div class="hero-cta reveal" style="--d: 260ms">
+            <a class="btn btn-primary" href="#projects">See my work <svg class="icon icon-shift" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
+          <ul class="socials reveal" style="--d: 320ms" aria-label="Find me online">
+            <li><a href="mailto:surjeetgautam82@gmail.com" aria-label="Email" title="Email"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a></li>
+            <li><a href="https://www.linkedin.com/in/surjeet-kumar01" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+            <li><a href="https://github.com/8851962638" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a></li>
+            <li><a href="tel:+918851962638" aria-label="Call +91 88519 62638" title="+91 88519 62638"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></a></li>
+          </ul>
+        </div>
+
+        <figure class="api-card reveal" style="--d: 220ms">
+          <figcaption class="sr-only">A sample API request that returns my profile as JSON.</figcaption>
+          <div class="api-bar">
+            <span class="method method-get">GET</span>
+            <span class="api-url"><span class="api-var">{{base_url}}</span>/me</span>
+            <button class="api-send" type="button" aria-label="Send the request again">Send <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg></button>
+          </div>
+          <div class="api-meta">
+            <span class="api-tab">Response</span>
+            <span class="api-status">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span class="status-text">200 OK</span>
+              <span class="api-time">38 ms</span>
+            </span>
+          </div>
+<pre class="api-body"><code id="api-json">{
+  "name": "Surjeet Kumar",
+  "roles": [
+    "Python Developer",
+    "Django Developer"
+  ],
+  "company": "Flexsin Technologies",
+  "stack": ["Python", "Django", "DRF"],
+  "ai": ["LLMs", "RAG", "LangChain"],
+  "database": "PostgreSQL",
+  "experience": "1+ years",
+  "domain": "Healthcare APIs"
+}</code></pre>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ About ============ -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <p class="endpoint reveal"><span class="method method-get">GET</span>/about</p>
+          <h2 class="section-title reveal">From the API to the server it runs on.</h2>
+          <div class="about-text reveal">
+            <p class="lead">I'm a Python Developer working with Django, Django REST Framework, and PostgreSQL on applications running in production.</p>
+            <p>I build REST APIs, payment integrations, and real-time systems, and I deploy them on Linux servers with Gunicorn, Nginx, and Daphne. When something breaks in production, I troubleshoot it there.</p>
+            <p>I also work with Generative AI: LLMs and RAG-based workflows integrated into Django applications.</p>
+          </div>
+        </div>
+
+        <aside class="headers-card reveal" aria-label="Quick facts">
+          <div class="headers-top">
+            <span>HTTP/1.1</span>
+            <span class="badge-ok">200 OK</span>
+          </div>
+          <dl class="headers">
+            <div><dt>Role</dt><dd>Python &amp; Django Developer</dd></div>
+            <div><dt>Company</dt><dd>Flexsin Technologies</dd></div>
+            <div><dt>Focus</dt><dd>REST APIs, payments, real-time systems</dd></div>
+            <div><dt>AI</dt><dd>LLMs, RAG, LangChain</dd></div>
+            <div><dt>Domain</dt><dd>Healthcare &amp; telemedicine</dd></div>
+            <div><dt>Experience</dt><dd><span data-exp-years>1+</span> years, since August 2024</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ Skills ============ -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <header class="section-head">
+          <p class="endpoint reveal"><span class="method method-get">GET</span>/skills</p>
+          <h2 class="section-title reveal">Skills &amp; toolkit</h2>
+          <p class="section-sub reveal">The tools I use to build, ship, and run backend services.</p>
+        </header>
+
+        <div class="skills-grid" data-stagger>
+          <article class="skill-card is-featured reveal">
+            <div class="skill-head">
+              <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg></span>
+              <h3>Backend</h3>
+              <span class="skill-tag">Core</span>
+            </div>
+            <p>Building REST APIs and the Django applications behind them, from authentication and permissions to payments and refunds.</p>
+            <ul class="chips">
+              <li>Django</li><li>Django REST Framework</li><li>Django ORM</li><li>REST APIs</li><li>Payment Integrations</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-head">
+              <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-cpu"/></svg></span>
+              <h3>AI / Generative AI</h3>
+            </div>
+            <p>LLM and RAG workflows inside Django applications.</p>
+            <ul class="chips"><li>LLMs</li><li>RAG</li><li>LangChain</li><li>Embeddings</li><li>Semantic Search</li><li>Vector Databases</li></ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-head">
+              <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg></span>
+              <h3>Programming</h3>
+            </div>
+            <p>The language I build with.</p>
+            <ul class="chips"><li>Python</li></ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-head">
+              <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-database"/></svg></span>
+              <h3>Database</h3>
+            </div>
+            <p>Relational databases behind the APIs.</p>
+            <ul class="chips"><li>PostgreSQL</li><li>MySQL</li></ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-head">
+              <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-zap"/></svg></span>
+              <h3>Real-time &amp; Async</h3>
+            </div>
+            <p>Background jobs, live updates, and push notifications.</p>
+            <ul class="chips"><li>Celery</li><li>Redis</li><li>Django Channels</li><li>WebSockets</li><li>Firebase Cloud Messaging</li></ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-head">
+              <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-server"/></svg></span>
+              <h3>Deployment</h3>
+            </div>
+            <p>Deploying, serving, and troubleshooting apps on Linux servers.</p>
+            <ul class="chips"><li>Linux</li><li>Ubuntu</li><li>Gunicorn</li><li>Nginx</li><li>Daphne</li><li>WSGI</li><li>ASGI</li></ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-head">
+              <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-git-branch"/></svg></span>
+              <h3>Tools</h3>
+            </div>
+            <p>Shipping changes and checking APIs.</p>
+            <ul class="chips"><li>Git</li><li>GitHub</li><li>Postman</li><li>cURL</li></ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-head">
+              <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-plug"/></svg></span>
+              <h3>Integrations</h3>
+            </div>
+            <p>Payments and calls.</p>
+            <ul class="chips"><li>Paystack</li><li>Twilio</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Experience ============ -->
+    <section class="section" id="experience">
+      <div class="container">
+        <header class="section-head">
+          <p class="endpoint reveal"><span class="method method-get">GET</span>/experience</p>
+          <h2 class="section-title reveal">Where I've worked</h2>
+          <p class="section-sub reveal">Building Django backends since 2024.</p>
+        </header>
+
+        <ol class="jobs">
+          <li class="job reveal">
+            <div class="job-when">
+              <span class="job-dates">Aug 2025 – Present</span>
+              <span class="badge-now"><span class="pulse" aria-hidden="true"></span>Current role</span>
+            </div>
+            <div class="job-body">
+              <h3>Python Developer</h3>
+              <p class="job-company">Flexsin Technologies</p>
+              <ul class="points">
+                <li>Develop and maintain Django REST APIs for healthcare applications, including appointments, consultations, doctor and patient profiles, and hospital services.</li>
+                <li>Implement payment and wallet workflows using Paystack, including transaction verification, commission calculations, and refund handling.</li>
+                <li>Build real-time notifications and background processing using Django Channels, WebSockets, Celery, Redis, and FCM.</li>
+                <li>Deploy and maintain Django applications on Ubuntu servers using Gunicorn, Nginx, and Daphne; troubleshoot production issues.</li>
+              </ul>
+              <ul class="chips chips-sm" aria-label="Tools used">
+                <li>Django REST Framework</li><li>PostgreSQL</li><li>Paystack</li><li>Django Channels</li><li>Celery</li><li>Redis</li><li>FCM</li><li>Nginx</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="job reveal">
+            <div class="job-when">
+              <span class="job-dates">Aug 2024 – Jan 2025</span>
+              <span class="badge-muted">Internship</span>
+            </div>
+            <div class="job-body">
+              <h3>Python Developer</h3>
+              <p class="job-company">Verts Services</p>
+              <ul class="points">
+                <li>Developed Django applications and REST APIs using Python and PostgreSQL, implementing authentication, role-based permissions, and reusable backend modules.</li>
+              </ul>
+              <ul class="chips chips-sm" aria-label="Tools used">
+                <li>Python</li><li>Django</li><li>REST APIs</li><li>PostgreSQL</li><li>Authentication</li><li>Role-based permissions</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ Projects ============ -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <header class="section-head">
+          <p class="endpoint reveal"><span class="method method-get">GET</span>/projects</p>
+          <h2 class="section-title reveal">Live projects I work on</h2>
+          <p class="section-sub reveal">Production applications where I build and support the backend.</p>
+        </header>
+
+        <div class="projects">
+          <article class="project project--pine reveal">
+            <div class="project-main">
+              <div class="project-top">
+                <span class="browser-chip" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span>clinikio.com</span>
+                <span class="project-index" aria-hidden="true">01</span>
+              </div>
+              <p class="project-kicker">Healthcare &amp; telemedicine platform</p>
+              <h3>Clinikio</h3>
+              <p class="project-desc">A live telemedicine platform with web and mobile apps. I develop its REST APIs, from consultations and bookings to payments, refunds, and AI-assisted features.</p>
+              <ul class="chips chips-sm" aria-label="Tech stack">
+                <li>Python</li><li>Django</li><li>Django REST Framework</li><li>PostgreSQL</li><li>Celery</li><li>Redis</li><li>WebSockets</li><li>FCM</li><li>Twilio</li><li>Paystack</li><li>LLM</li><li>RAG</li>
+              </ul>
+              <a class="btn btn-ghost btn-small project-link" href="https://clinikio.com/" target="_blank" rel="noopener noreferrer">Visit clinikio.com <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+            </div>
+            <div class="project-detail">
+              <p class="detail-label">What I do</p>
+              <ul class="points">
+                <li>Develop APIs for appointments, urgent consultations, broadcast requests, doctor availability, and medical summaries.</li>
+                <li>Implement payment, wallet, commission, refund, and consultation fee workflows.</li>
+                <li>Apply LLM and RAG concepts in Django-based workflows for context-aware information retrieval and AI-assisted application functionality.</li>
+                <li>Maintain real-time notifications, background tasks, and production deployments.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project project--saffron reveal">
+            <div class="project-main">
+              <div class="project-top">
+                <span class="browser-chip" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span>carerdirect.com</span>
+                <span class="project-index" aria-hidden="true">02</span>
+              </div>
+              <p class="project-kicker">Django web application</p>
+              <h3>Carers Direct</h3>
+              <p class="project-desc">A live Django web application. I helped migrate and deploy it to production, and worked on its APIs and day-to-day stability.</p>
+              <ul class="chips chips-sm" aria-label="Tech stack">
+                <li>Python</li><li>Django</li><li>Django REST Framework</li><li>PostgreSQL</li><li>Linux</li>
+              </ul>
+              <a class="btn btn-ghost btn-small project-link" href="http://carerdirect.com/" target="_blank" rel="noopener noreferrer">Visit carerdirect.com <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+            </div>
+            <div class="project-detail">
+              <p class="detail-label">What I do</p>
+              <ul class="points">
+                <li>Contributed to application migration, deployment, API integration, maintenance, and production troubleshooting.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Education ============ -->
+    <section class="section" id="education">
+      <div class="container">
+        <header class="section-head">
+          <p class="endpoint reveal"><span class="method method-get">GET</span>/education</p>
+          <h2 class="section-title reveal">Education</h2>
+        </header>
+
+        <ol class="jobs">
+          <li class="job reveal">
+            <div class="job-when">
+              <span class="job-dates">2024</span>
+            </div>
+            <div class="job-body">
+              <h3>B.Tech in Computer Science and Engineering</h3>
+              <p class="job-company">Dronacharya Group of Institutions</p>
+              <p class="edu-score">CGPA: 6.3/10</p>
+            </div>
+          </li>
+
+          <li class="job reveal">
+            <div class="job-when">
+              <span class="job-dates">2020</span>
+            </div>
+            <div class="job-body">
+              <h3>Class XII – CBSE</h3>
+              <p class="job-company">DAV Senior Secondary School</p>
+              <p class="edu-score">60.6%</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ Contact ============ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div class="contact-copy">
+            <p class="endpoint"><span class="method method-post">POST</span>/contact</p>
+            <h2 class="section-title">Let's work together</h2>
+            <p class="contact-intro">Have an opportunity, a project, or a Django backend that needs building? I'd love to hear from you.</p>
+
+            <ul class="contact-list">
+              <li>
+                <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span>
+                <a href="mailto:surjeetgautam82@gmail.com">surjeetgautam82<wbr>@gmail.com</a>
+                <button class="copy-btn" type="button" data-copy="surjeetgautam82@gmail.com" aria-label="Copy email address" title="Copy email address">
+                  <svg class="icon i-copy" aria-hidden="true"><use href="#i-copy"/></svg>
+                  <svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg>
+                </button>
+              </li>
+              <li>
+                <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>
+                <a href="tel:+918851962638">+91 88519 62638</a>
+              </li>
+              <li>
+                <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></span>
+                <a href="https://www.linkedin.com/in/surjeet-kumar01" target="_blank" rel="noopener noreferrer">linkedin.com/in/surjeet-kumar01</a>
+              </li>
+              <li>
+                <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></span>
+                <a href="https://github.com/8851962638" target="_blank" rel="noopener noreferrer">github.com/8851962638</a>
+              </li>
+              <li>
+                <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg></span>
+                <a href="Surjeet-Kumar-CV.pdf" download>Download my CV (PDF)</a>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form" id="contact-form" data-to="surjeetgautam82@gmail.com" novalidate>
+            <div class="form-head">
+              <span class="method method-post">POST</span>
+              <span>/contact</span>
+            </div>
+            <div class="field">
+              <label for="cf-name">Your name</label>
+              <input id="cf-name" name="name" type="text" autocomplete="name" placeholder="Full name" required>
+              <small class="field-error" id="cf-name-error" hidden>Please add your name.</small>
+            </div>
+            <div class="field">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" name="message" rows="5" placeholder="Hi Surjeet, I'd like to talk about…" required></textarea>
+              <small class="field-error" id="cf-message-error" hidden>Please write a short message.</small>
+            </div>
+            <button class="btn btn-accent" type="submit">Send request <svg class="icon icon-shift" aria-hidden="true"><use href="#i-send"/></svg></button>
+            <p class="form-note">Opens your email app with the message ready to send.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Surjeet Kumar. Built with HTML, CSS, and JavaScript.</p>
+      <a class="to-top" href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
